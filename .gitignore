@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env.*
+*.log
+.DS_Store
+*.p8
+*.p12
+*.jks
+*.mobileprovision
+ios/
+android/

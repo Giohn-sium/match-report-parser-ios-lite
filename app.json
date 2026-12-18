@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "referto-s4y-open",
+    "slug": "referto-s4y-open",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.refertos4yopen",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Serve per fotografare Mod. 2, distinte e taccuino arbitrale.",
+        "NSPhotoLibraryUsageDescription": "Serve per selezionare le foto di distinte, Mod. 2 e taccuino.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Serve per selezionare le foto dei documenti di gara.",
+          "cameraPermission": "Serve per fotografare i documenti di gara."
+        }
+      ],
+      "expo-document-picker",
+      "expo-secure-store"
+    ],
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    }
+  }
+}
