@@ -8,6 +8,25 @@ Utilizza modelli AI Vision gratuiti (`:free`) di **OpenRouter** (es. `nvidia/nem
 
 ---
 
+## Avvio immediato con Expo Go (senza PC)
+
+Se hai già **Expo Go** sul tuo iPhone o Android, inquadra questo **QR Code** con la fotocamera per aprire subito **`referto-s4y-open`** (funziona ovunque, anche in 4G/5G):
+
+<p align="center">
+  <img src="./expo-qr.png" alt="QR Code Expo Go - referto-s4y-open" width="240" />
+</p>
+
+1. Installa gratuitamente **Expo Go** da App Store o Google Play.
+2. Inquadra il QR Code sopra con la fotocamera del telefono e tocca **Apri in Expo Go**.
+3. Entra in **Impostazioni** → tocca **`Apri openrouter.ai/keys ↗`** per creare la tua chiave gratuita (`0 €`, nessuna carta di credito) e incollala nell'app.
+
+Link diretto permanente (utile anche per creare un'icona sulla Home con *Comandi Rapidi* su iPhone):
+```text
+exp://u.expo.dev/c1207aad-9e75-4581-a4ab-495766c6c1b7?channel-name=production&runtime-version=exposdk:58.0.0
+```
+
+---
+
 ## Come funziona (3 passi)
 
 1. **Passo 1 — Caricamento dei 4 documenti (`UploadScreen`)**
@@ -101,6 +120,7 @@ referto-s4y-open/
 ├── babel.config.js                        # Preset Babel Expo
 ├── README.md                              # Istruzioni, requisiti e postilla privacy
 ├── PRIVACY.md                             # Informativa estesa su dati e privacy
+├── expo-qr.png                            # QR Code avvio rapido Expo Go
 └── src/
     ├── components/
     │   ├── PdfRasterizerWebView.tsx       # Conversione PDF -> JPEG (pdf.js) per Vision AI
