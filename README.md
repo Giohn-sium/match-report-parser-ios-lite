@@ -69,8 +69,8 @@ exp://u.expo.dev/c1207aad-9e75-4581-a4ab-495766c6c1b7?channel-name=production&ru
 
 ### 1. Scarica il repository e installa le dipendenze
 ```bash
-git clone https://github.com/Giohn-sium/referto-s4y-open.git
-cd referto-s4y-open
+git clone https://github.com/Giohn-sium/match-report-parser-ios-lite.git
+cd match-report-parser-ios-lite
 npm install
 ```
 *(In alternativa, scarica lo ZIP da GitHub, estrailo e apri il terminale dentro la cartella.)*
